@@ -59,7 +59,7 @@ export const site = {
   // changes so the site and the CV never disagree.
   cta: {
     label: "Download CV",
-    href: "/cv.pdf",
+    href: "/media/ChetanRathore_CV.pdf",
     download: "",
   },
 
