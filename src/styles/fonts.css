@@ -1,0 +1,45 @@
+/* ===========================================================================
+   FONTS — self-hosted, replaces next/font/local from the original project.
+   The woff2 files are the exact latin-subset files Google was serving, copied
+   to /public/fonts. base.css reads the three --font-* variables defined below.
+   =========================================================================== */
+
+/* Headings and body — variable weight 400–900 (the reference sets wght 666). */
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("/fonts/SchibstedGrotesk-Variable.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Small UI labels, tags, buttons — DM Mono, two static weights. */
+@font-face {
+  font-family: "DM Mono";
+  src: url("/fonts/DMMono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("/fonts/DMMono-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* The oversized condensed wordmark — one variable file, used at 300/600/900. */
+@font-face {
+  font-family: "Big Shoulders";
+  src: url("/fonts/BigShoulders-Variable.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-schibsted: "Schibsted Grotesk";
+  --font-dm-mono: "DM Mono";
+  --font-big-shoulders: "Big Shoulders";
+}
