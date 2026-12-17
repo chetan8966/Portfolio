@@ -89,7 +89,7 @@ export const site = {
         items: [
           {
             label: "Who I am",
-            body: "B.Tech in Computer Science, front-end developer since 2024. Web in React and Next.js, mobile in React Native — the same person covering both ends of a product.",
+            body: "B.Tech in Computer Science, front-end developer since 2026. Web in React, Mobile in React Native — the same person covering both ends of a product.",
           },
           {
             label: "How I work",
@@ -125,15 +125,15 @@ export const site = {
         items: [
           {
             label: "Built",
-            body: "Delivered customer-facing web apps in React and Next.js — whole pages and new features, owned from design handoff to release.",
+            body: "Worked on building responsive web pages using React, focusing on clean UI and user-friendly designs.",
           },
           {
             label: "Components",
-            body: "Built the shared component library the team worked from — one set of buttons, forms and layouts, so every page looked and behaved the same.",
+            body: "Created reusable React components for buttons, forms, and layouts to maintain consistent design across pages.",
           },
           {
             label: "Quality",
-            body: "Owned the front end from first commit to release — fast loads, layouts that held at every screen size, and problems caught before clients ever saw them.",
+            body: "Improved UI responsiveness, fixed basic frontend issues, and tested layouts across different screen sizes.",
           },
         ],
       },
@@ -173,9 +173,7 @@ export const site = {
     { name: "Tailwind", icon: "tailwind" },
     { name: "Bootstrap", icon: "bootstrap" },
     // Row 2 — design, version control, CMS, then the AI-assisted workflow.
-    { name: "Redux", icon: "redux" },
     { name: "Git", icon: "git" },
-    { name: "Next.js", icon: "nextjs" },
     { name: "React Native", icon: "react-native" },
     { name: "Claude", icon: "claude" },
     { name: "MCP", icon: "mcp" },
