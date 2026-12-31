@@ -59,7 +59,7 @@ export const site = {
   // changes so the site and the CV never disagree.
   cta: {
     label: "Download CV",
-    href: "/media/ChetanRathore_CV.pdf",
+    href: "/media/ChetanRathore_Resume.pdf",
     download: "",
   },
 
@@ -121,7 +121,7 @@ export const site = {
       // },
       {
         title: "SM CloudMyle LLP",
-        duration: "Jul 2026 — Nov 2026 · Front-End Developer",
+        duration: "Jul 2026 — Dec 2026 · Front-End Developer",
         items: [
           {
             label: "Built",
@@ -168,15 +168,20 @@ export const site = {
     // Row 1 — the core front-end stack a recruiter screens for first.
     { name: "HTML", icon: "html" },
     { name: "CSS", icon: "css" },
-    { name: "JavaScript", icon: "javascript" },
-    { name: "React", icon: "react" },
-    { name: "Tailwind", icon: "tailwind" },
     { name: "Bootstrap", icon: "bootstrap" },
+    { name: "Tailwind", icon: "tailwind" },
+    { name: "JavaScript", icon: "javascript" },
+    { name: "TypeScript", icon: "typescript" },
+    { name: "React", icon: "react" },
+    { name: "React Native", icon: "react-native" },
+    { name: "Python", icon: "python" },
+    { name: "SQL", icon: "sql" },
     // Row 2 — design, version control, CMS, then the AI-assisted workflow.
     { name: "Git", icon: "git" },
-    { name: "React Native", icon: "react-native" },
+    
     { name: "Claude", icon: "claude" },
-    { name: "MCP", icon: "mcp" },
+    // { name: "MCP", icon: "mcp" },
+    
   ],
 
   // ---------------------------------------------------------------------------
